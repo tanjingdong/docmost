@@ -323,6 +323,7 @@ export interface Pages {
   baseSchemaVersion: Generated<number>;
   isLocked: Generated<boolean>;
   lastUpdatedById: string | null;
+  metadata: Generated<Json>;
   parentPageId: string | null;
   position: string | null;
   slugId: string;

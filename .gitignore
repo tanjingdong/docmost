@@ -41,3 +41,5 @@ lerna-debug.log*
 .nx
 .nx/installation
 .nx/cache
+dev_tools/部署到生产环境.sh
+dev_tools/发布到生产环境.sh
