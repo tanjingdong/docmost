@@ -17,6 +17,7 @@ import { EventEmitterModule } from '@nestjs/event-emitter';
 import { HealthModule } from './integrations/health/health.module';
 import { ExportModule } from './integrations/export/export.module';
 import { ImportModule } from './integrations/import/import.module';
+import { TansImportModule } from './integrations/tans-import/tans-import.module';
 import { SecurityModule } from './integrations/security/security.module';
 import { TelemetryModule } from './integrations/telemetry/telemetry.module';
 import { RedisModule } from '@nestjs-labs/nestjs-ioredis';
@@ -74,6 +75,7 @@ try {
     StaticModule,
     HealthModule,
     ImportModule,
+    TansImportModule,
     ExportModule,
     StorageModule.forRootAsync({
       imports: [EnvironmentModule],
